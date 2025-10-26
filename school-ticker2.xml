@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Springfield Primary School Ticker</title>
+    <link>https://school.local/</link>
+    <description>Information for our digital signage screens</description>
+
+    <item><title>Mon 3 Nov – Spaghetti bolognese and fruit crumble</title></item>
+    <item><title>Thu 6 Nov – Year 4 Science Museum trip</title></item>
+    <item><title>Fri 7 Nov – School closes at 2 pm for training</title></item>
+  </channel>
+</rss>
